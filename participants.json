@@ -1,0 +1,9 @@
+{
+  "reveal_date": "2026-12-01",
+  "budget": "$20 USD",
+  "participants": [
+    {"name": "Matias", "email": "miqueipo16@gmail.com", "exclude_group": "family_a", "wishlist": "Lego, board games"},
+    {"name": "Clara", "email": "claragena4@gmail.com", "exclude_group": "family_a", "wishlist": "Books, plants"},
+    {"name": "Giuliana", "email": "shulibel0@gmail.com", "exclude_group": null, "wishlist": "Art supplies"}
+  ]
+}
