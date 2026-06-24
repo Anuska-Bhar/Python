@@ -4,6 +4,7 @@
   "participants": [
     {"name": "Matias", "email": "miqueipo16@gmail.com", "exclude_group": "family_a", "wishlist": "Lego, board games"},
     {"name": "Clara", "email": "claragena4@gmail.com", "exclude_group": "family_a", "wishlist": "Books, plants"},
+    {"name": "Pedro", "email": "pedro@example.com", "exclude_group": null, "wishlist": "Coffee"},
     {"name": "Giuliana", "email": "shulibel0@gmail.com", "exclude_group": null, "wishlist": "Art supplies"}
   ]
 }
