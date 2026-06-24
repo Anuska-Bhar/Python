@@ -7,4 +7,4 @@ Built for the person who organizes the same gift exchange every year and is tire
 
 **Highlights:** exclusion rules for couples/family, multi-year repeat prevention, dry-run previews before anything sends, retry-safe email delivery, zero secrets committed to git.
 
-📂 [`/secret-santa`](./secret-santa) — full setup and usage instructions.
+📂 [`/SecretSanta`](./SecretSanta) — full setup and usage instructions.
